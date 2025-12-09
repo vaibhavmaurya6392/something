@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feedback / Complaint Form</title>
+</head>
+<body>
+    <h2>Feedback / Complaint Form</h2>
+
+    <!-- Uses FormSubmit (no backend needed) -->
+    <form action="https://formsubmit.co/mauryanaman097@gmail.com" method="POST">
+
+        <!-- Disable captcha -->
+        <input type="hidden" name="_captcha" value="false">
+
+        <!-- Redirect after submission -->
+        <input type="hidden" name="_next" value="https://thankyoupage.com">
+
+        <label>Your Name:</label><br>
+        <input type="text" name="name" required><br><br>
+
+        <label>Your Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Your Complaint / Feedback:</label><br>
+        <textarea name="message" rows="5" required></textarea><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+</body>
+</html>
